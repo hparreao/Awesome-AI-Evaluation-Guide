@@ -800,6 +800,8 @@ def cached_evaluate(input_hash, output_hash):
 - **[Hugging Face Evaluate](https://github.com/huggingface/evaluate)** - Library for easily evaluating ML models and datasets
 - **[Microsoft Promptflow](https://github.com/microsoft/promptflow)** - Evaluation flows for LLM applications
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** - Open-source lesson player and model-comparison benchmark demonstrating why generated diagrams should be evaluated separately from explanatory text; results are maintainer-published.
 #### Runnable examples
 - **[G-Eval workflow](examples/llm_as_judge/g_eval_workflow.py)** - Separate critical dimensions from other evaluator outputs
 - **[SCORE workflow](examples/consistency_robustness/score_workflow.py)** - Compare accuracy and consistency across variations
