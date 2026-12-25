@@ -842,6 +842,7 @@ def cached_evaluate(input_hash, output_hash):
 - **[Google PaLM Technical Report](https://arxiv.org/abs/2204.02311)** - Comprehensive evaluation across 150+ tasks
 
 ---
+- **[Document grounding for AI assistants](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding)** - Synthetic policy-answer evaluation with source excerpts, replay instructions, and per-case results including a false alert.
 
 ## Research Context
 
